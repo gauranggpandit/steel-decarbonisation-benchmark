@@ -1,5 +1,7 @@
 # Steel Decarbonisation Benchmark
 
+**Interactive dashboard:** [Steel Decarbonisation Benchmark on Tableau Public](https://public.tableau.com/app/profile/gaurang.gautam.pandit/viz/SteelDecarbonisationBenchmark8Producers/Dashboard)
+
 Benchmarks 8 major steelmakers' technology mix against their emissions intensity, combining plant-level asset data with figures an LLM extracts from annual and sustainability reports, and measures how accurate that extraction is by checking every field by hand.
 
 ## Results
